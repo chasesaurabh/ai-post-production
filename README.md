@@ -1,6 +1,27 @@
 # AI Post-Production
 
-Listening exercises for *AI Post-Production: A Video Editor’s Guide to Getting More from the Footage You Have*. You can do the editorial comparison in any audio or video editor that plays WAV files.
+Practice rushes, editable timelines and listening exercises for *AI Post-Production*.
+
+## Read, cut and compare
+
+Download **ai-post-production-practice-book-v1.0.0.zip** from the [first-edition companion release](https://github.com/chasesaurabh/ai-post-production/releases/tag/book-v1.0.0). Extract it before opening a project. Keep the folders inside `media-kit` together. The four reference films play in a normal media player. The editable timelines were tested with Shotcut 26.11.15 on Windows.
+
+| Chapters | Open or listen to |
+| --- | --- |
+| 1–4 | The rushes starter, `cue-sheet.json`, `interview-asr.json` and the two-voice comparison |
+| 5–6 | The two one-minute profiles in `projects`, and `comparisons/selector-first-four.wav` |
+| 7–10 | The grinder comparison and the sound-and-captions folder |
+| 11–14 | Portrait crop comparisons, the rear-cup matte and the two C12 extensions |
+| 15–18 | The two portrait cuts, the revised ending and the reference exports |
+
+Use the image or sound itself first. These optional commands help check a disputed source time or find two similar answers. Run them from the extracted source directory, with the extracted `media-kit` alongside it.
+
+```sh
+python source_clock.py ../media-kit/rushes
+python phrase_search.py ../media-kit/interview-asr.json ../media-kit/cue-sheet.json "blue cups on friday" "see from the door"
+```
+
+Python 3.10 or later runs both commands. The clock exercise also needs FFmpeg in your command search path, or the path to its executable supplied with `--ffmpeg`. The grinder exercise below uses NumPy and FFmpeg with the `arnndn` filter. The code license is MIT. Consult `MEDIA-RIGHTS.md` in the practice kit for the separate media terms and recording credits.
 
 ## Reproduce the grinder comparison
 
