@@ -4,7 +4,7 @@ Practice rushes, editable timelines and listening exercises for *AI Post-Product
 
 ## Read, cut and compare
 
-Download **ai-post-production-practice-book-v1.0.0.zip** from the [first-edition companion release](https://github.com/chasesaurabh/ai-post-production/releases/tag/book-v1.0.0). Extract it before opening a project. Keep the folders inside `media-kit` together. The four reference films play in a normal media player. The editable timelines were tested with Shotcut 26.11.15 on Windows.
+Download **ai-post-production-practice-book-v1.0.1.zip** from the [first-edition companion release](https://github.com/chasesaurabh/ai-post-production/releases/tag/book-v1.0.1). Extract it before opening a project. Keep the folders inside `media-kit` together. The four reference films play in a normal media player. The timelines were rendered with Shotcut’s 26.11.15 engine on Windows. Split, Lift and Undo were also tested in the Shotcut 25.03.29 editor on Linux. This patch gives each use of a source clip its own editable instance.
 
 | Chapters | Open or listen to |
 | --- | --- |
